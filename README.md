@@ -1,2 +1,2 @@
 # SNXY-SN07
-Deprecated 7th 3D printer design compromising diametrical opposites: PAEK Polymers capable and light enough to be single-man portable.
+My 7th Printer:  IDEX, 130C internal Temp, 18" x 14" work area
