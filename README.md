@@ -1,4 +1,4 @@
-# SNXY-SN05
+# SNXY-SN05 ~ 2022
 - 18" x 14" Bedarea
 - IDEX
 - 90C internal chamber temp
@@ -9,7 +9,7 @@
 
 <img width="4032" height="3024" alt="IMG_5356" src="https://github.com/user-attachments/assets/92c07c54-1293-4ca8-a9ab-0033079384bf" />
 
-# SNXY-SN06
+# SNXY-SN06 ~ 2024
 - 18" x 14" Bedarea
 - IDEX
 - 120C internal chamber temp
@@ -20,7 +20,7 @@
 <img width="4032" height="3024" alt="IMG_2322" src="https://github.com/user-attachments/assets/59e622e6-0cc4-42a4-b968-5563bbcada19" />
 <img width="4032" height="3024" alt="387CACC7-05DC-409F-9F56-002335AA2E30" src="https://github.com/user-attachments/assets/886b899b-2aaf-46d7-ac2d-80a512eb3d6c" />
 
-# SNXY-SN07
+# SNXY-SN07 ~ 2025
 - 18" x 14" Bedarea
 - Single Toolhead
 - 160C internal chamber temp
