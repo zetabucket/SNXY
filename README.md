@@ -1,4 +1,14 @@
 Home for my family of highly portable, high temp printers designed to print Ultem and PEKK
+# SNXY-SN05
+- 18" x 14" Bedarea
+- IDEX
+- 90C internal chamber temp
+- 450C nozzle temp
+- 120V 15A Compatible
+- Heavy as Shit
+- I hated this door
+
+<img width="4032" height="3024" alt="IMG_5356" src="https://github.com/user-attachments/assets/92c07c54-1293-4ca8-a9ab-0033079384bf" />
 
 # SNXY-SN06
 - 18" x 14" Bedarea
