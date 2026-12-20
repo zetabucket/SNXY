@@ -1,4 +1,3 @@
-Home for my family of highly portable, high temp printers designed to print Ultem and PEKK
 # SNXY-SN05
 - 18" x 14" Bedarea
 - IDEX
